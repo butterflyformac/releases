@@ -3,6 +3,29 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.26.2</title>
+            <pubDate>Sun, 29 Nov 2026 00:19:14 +0100</pubDate>
+            <sparkle:version>841</sparkle:version>
+            <sparkle:shortVersionString>1.26.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## New
+- A + button at the end of the workspace row in Overview creates a new empty workspace or a workspace from a template, right from Overview.
+- Right-click a workspace in Overview to apply a template to it.
+- The tour now teaches how to carry windows on the map from the keyboard: keep holding Control + Option, add Shift and press ← or →.
+
+## Improved
+- The tour can be finished with the keyboard alone, explains Control, Option and Shift on every step that uses them, and says that Esc skips it.
+- Before you allow Accessibility, Butterfly now says that all your open windows will go on one strip and come back where they were when you quit.
+- Pressing Control + Option + ← on the first window (or → on the last) now plays the system alert sound instead of doing nothing.
+- Clearer button names: "No thanks, start Butterfly" at the end of the tour and "Show Butterfly in Finder" under Uninstall.
+
+## Fixed
+- A window opened or moved next to a window that keeps a minimum width now makes room right away, instead of only after restarting Butterfly.
+- Layout names are limited to 60 characters, so a very long name no longer spills across Settings.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.26.2/Butterfly-1.26.2.zip" length="5876362" type="application/octet-stream" sparkle:edSignature="RMoiMyU9dqjvdpmYJ9c6JPtZUrBAUh3GR37LuHEoAQttCByzZI1tGGXIMA14ze17PGILVv74wH1EX2fBJl8rAQ=="/>
+        </item>
+        <item>
             <title>1.26.1</title>
             <pubDate>Sat, 28 Nov 2026 15:19:41 +0100</pubDate>
             <sparkle:version>835</sparkle:version>
@@ -33,17 +56,6 @@
 - In the last 3 days of your trial, the Butterfly menu shows how many days are left with a Buy button. Before, it showed only on the last day.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.26.0/Butterfly-1.26.0.zip" length="5859003" type="application/octet-stream" sparkle:edSignature="uNwM1LYYfkNq8WodvyZNlZ+nmL8Vh8qS7vYeg93PqIjwFk9p1nzwV1kRlG01mBUf53U5Ebk00WbJuSsV6v3dAw=="/>
-        </item>
-        <item>
-            <title>1.25.7</title>
-            <pubDate>Thu, 26 Nov 2026 22:41:05 +0100</pubDate>
-            <sparkle:version>820</sparkle:version>
-            <sparkle:shortVersionString>1.25.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- A window that can't get narrower, like WhatsApp, no longer pushes its neighbour off the screen. When two windows share a small screen half and half and one of them needs more room, the other one gives up the difference, so both stay fully visible and clicking between them no longer scrolls the strip. Before, the neighbour next to a second monitor could disappear completely.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.25.7/Butterfly-1.25.7.zip" length="5831079" type="application/octet-stream" sparkle:edSignature="053kMsoEpJNOnl1L5CI+c9Cob170n/vqnEz81fS4+1rWneNbWs/hkRtfRso57hXrDh98blSdijIohWgVMA2uDA=="/>
         </item>
     </channel>
 </rss>
