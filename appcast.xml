@@ -3,6 +3,24 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.29.1</title>
+            <pubDate>Thu, 03 Dec 2026 00:36:06 +0100</pubDate>
+            <sparkle:version>867</sparkle:version>
+            <sparkle:shortVersionString>1.29.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## New
+- Open new windows at full width: turn on New windows: Full width in the Butterfly menu or in Settings › Strip & Windows. Control + Option + F brings the standard width back.
+
+## Improved
+- On larger displays, a light swipe now moves between full-width windows the same way as between half-width ones.
+
+## Fixed
+- A window you hide with Command + H or minimize to the Dock now comes back with its width and to its place on the strip, instead of at the standard width next to the focused window.
+- Butterfly now recognizes the built-in trackpad on MacBooks that showed "No trackpad" in Settings and the tour, such as the 2021 MacBook Pro.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.1/Butterfly-1.29.1.zip" length="6063348" type="application/octet-stream" sparkle:edSignature="oPwolzWn059X7llH187O6aP0GRHPf/VeAWb3GzbyRli4LiCEJNLFp+4Qg0wNl4nLSs/EQ0De0sGqk3IBTk9kBA=="/>
+        </item>
+        <item>
             <title>1.29.0</title>
             <pubDate>Thu, 03 Dec 2026 00:09:51 +0100</pubDate>
             <sparkle:version>865</sparkle:version>
@@ -36,22 +54,6 @@
 - The card at the edge shared with another display no longer flickers when you keep swiping past the end of the strip.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.28.0/Butterfly-1.28.0.zip" length="6048014" type="application/octet-stream" sparkle:edSignature="n9KF2/z3anzekRVGg0Dn+LbUS0d41fBblSYbLgPH3+oTiPqKcLRpW/plpGc1sfYU+k2M/hyN11fiYyq1W6LSBA=="/>
-        </item>
-        <item>
-            <title>1.27.0</title>
-            <pubDate>Wed, 02 Dec 2026 11:39:32 +0100</pubDate>
-            <sparkle:version>848</sparkle:version>
-            <sparkle:shortVersionString>1.27.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## New
-- During the trial, Butterfly shows at most one short tip a day about a feature you haven't tried yet: scrolling the strip, Overview, saved layouts, stacks, the map or workspaces. Never on day 1, never after you buy, and you can turn it off with Show tips in Settings › General.
-
-## Improved
-- The trial reminder at 3 days and on the last day shows what Butterfly has done for you: hours on the strip, or your windows and saved layouts.
-- The license window lists what you keep with a license: your strip, saved layouts, workspaces and the features you've been using.
-- After the trial ends, the license window says that tiling pauses when you close it and that your windows stay open.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.27.0/Butterfly-1.27.0.zip" length="5933387" type="application/octet-stream" sparkle:edSignature="q4AQATk7o9WOjAXba6Vg/KhBRQdtVyQJU6MhgHVN7zlTRc46pzi+cvLIyxd3alR3V3jW8v/o6t5zcrzuhJyfBQ=="/>
         </item>
     </channel>
 </rss>
