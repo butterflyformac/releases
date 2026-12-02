@@ -3,6 +3,23 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.29.0</title>
+            <pubDate>Thu, 03 Dec 2026 00:09:51 +0100</pubDate>
+            <sparkle:version>865</sparkle:version>
+            <sparkle:shortVersionString>1.29.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## New
+- Open new windows at full width: turn on New windows: Full width in the Butterfly menu or in Settings › Strip & Windows. Control + Option + F brings the standard width back.
+
+## Improved
+- On larger displays, a light swipe now moves between full-width windows the same way as between half-width ones.
+
+## Fixed
+- A window you hide with Command + H or minimize to the Dock now comes back with its width and to its place on the strip, instead of at the standard width next to the focused window.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.0/Butterfly-1.29.0.zip" length="6063279" type="application/octet-stream" sparkle:edSignature="jDxGuWlxIlJ5GmADqqmgaLg8SZiCEw9gSZPZLlWRBb9188P7Z02BtuHeIi1n8hY3DOSfw+NjfOtpDX2BJC5OAQ=="/>
+        </item>
+        <item>
             <title>1.28.0</title>
             <pubDate>Wed, 02 Dec 2026 21:19:18 +0100</pubDate>
             <sparkle:version>861</sparkle:version>
@@ -35,29 +52,6 @@
 - After the trial ends, the license window says that tiling pauses when you close it and that your windows stay open.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.27.0/Butterfly-1.27.0.zip" length="5933387" type="application/octet-stream" sparkle:edSignature="q4AQATk7o9WOjAXba6Vg/KhBRQdtVyQJU6MhgHVN7zlTRc46pzi+cvLIyxd3alR3V3jW8v/o6t5zcrzuhJyfBQ=="/>
-        </item>
-        <item>
-            <title>1.26.2</title>
-            <pubDate>Sun, 29 Nov 2026 00:19:14 +0100</pubDate>
-            <sparkle:version>841</sparkle:version>
-            <sparkle:shortVersionString>1.26.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## New
-- A + button at the end of the workspace row in Overview creates a new empty workspace or a workspace from a template, right from Overview.
-- Right-click a workspace in Overview to apply a template to it.
-- The tour now teaches how to carry windows on the map from the keyboard: keep holding Control + Option, add Shift and press ← or →.
-
-## Improved
-- The tour can be finished with the keyboard alone, explains Control, Option and Shift on every step that uses them, and says that Esc skips it.
-- Before you allow Accessibility, Butterfly now says that all your open windows will go on one strip and come back where they were when you quit.
-- Pressing Control + Option + ← on the first window (or → on the last) now plays the system alert sound instead of doing nothing.
-- Clearer button names: "No thanks, start Butterfly" at the end of the tour and "Show Butterfly in Finder" under Uninstall.
-
-## Fixed
-- A window opened or moved next to a window that keeps a minimum width now makes room right away, instead of only after restarting Butterfly.
-- Layout names are limited to 60 characters, so a very long name no longer spills across Settings.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.26.2/Butterfly-1.26.2.zip" length="5876362" type="application/octet-stream" sparkle:edSignature="RMoiMyU9dqjvdpmYJ9c6JPtZUrBAUh3GR37LuHEoAQttCByzZI1tGGXIMA14ze17PGILVv74wH1EX2fBJl8rAQ=="/>
         </item>
     </channel>
 </rss>
