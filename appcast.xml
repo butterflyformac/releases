@@ -3,6 +3,22 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.27.0</title>
+            <pubDate>Wed, 02 Dec 2026 11:39:32 +0100</pubDate>
+            <sparkle:version>848</sparkle:version>
+            <sparkle:shortVersionString>1.27.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## New
+- During the trial, Butterfly shows at most one short tip a day about a feature you haven't tried yet: scrolling the strip, Overview, saved layouts, stacks, the map or workspaces. Never on day 1, never after you buy, and you can turn it off with Show tips in Settings › General.
+
+## Improved
+- The trial reminder at 3 days and on the last day shows what Butterfly has done for you: hours on the strip, or your windows and saved layouts.
+- The license window lists what you keep with a license: your strip, saved layouts, workspaces and the features you've been using.
+- After the trial ends, the license window says that tiling pauses when you close it and that your windows stay open.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.27.0/Butterfly-1.27.0.zip" length="5933387" type="application/octet-stream" sparkle:edSignature="q4AQATk7o9WOjAXba6Vg/KhBRQdtVyQJU6MhgHVN7zlTRc46pzi+cvLIyxd3alR3V3jW8v/o6t5zcrzuhJyfBQ=="/>
+        </item>
+        <item>
             <title>1.26.2</title>
             <pubDate>Sun, 29 Nov 2026 00:19:14 +0100</pubDate>
             <sparkle:version>841</sparkle:version>
@@ -40,22 +56,6 @@
 - If you skipped the tour before allowing Accessibility, Butterfly now shows how to move between windows as soon as tiling starts.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.26.1/Butterfly-1.26.1.zip" length="5863601" type="application/octet-stream" sparkle:edSignature="5YDT2roWxN2rDojOb100SH+deq1ZH3lA1vn8xq99VfYRxE25/Daov2fl6QFdcFJc8nBT7zBW0ARquYydts9eBA=="/>
-        </item>
-        <item>
-            <title>1.26.0</title>
-            <pubDate>Fri, 27 Nov 2026 11:38:11 +0100</pubDate>
-            <sparkle:version>832</sparkle:version>
-            <sparkle:shortVersionString>1.26.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## New
-- Need more time? When your trial ends, you can get 3 more days once, right from the trial window.
-- In the last days of your trial, Butterfly reminds you once with a small note at the bottom of the screen, and only when you are not moving windows or on a call.
-
-## Improved
-- The launch price of $4.99 lasts until Monday, November 30. After that Butterfly costs from $7.99, still a one-time purchase with no subscription. The license window now shows this, along with how many hours Butterfly has kept your windows on the strip.
-- In the last 3 days of your trial, the Butterfly menu shows how many days are left with a Buy button. Before, it showed only on the last day.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.26.0/Butterfly-1.26.0.zip" length="5859003" type="application/octet-stream" sparkle:edSignature="uNwM1LYYfkNq8WodvyZNlZ+nmL8Vh8qS7vYeg93PqIjwFk9p1nzwV1kRlG01mBUf53U5Ebk00WbJuSsV6v3dAw=="/>
         </item>
     </channel>
 </rss>
