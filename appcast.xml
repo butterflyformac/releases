@@ -3,6 +3,23 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.29.2</title>
+            <pubDate>Thu, 03 Dec 2026 12:39:26 +0100</pubDate>
+            <sparkle:version>882</sparkle:version>
+            <sparkle:shortVersionString>1.29.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Improved
+- On a display with neighbours on both sides, clicking a wider window now keeps the window next to it in view: the strip moves only as far as needed, and a window mostly on its display stays visible instead of being replaced by a card.
+
+## Fixed
+- Windows of apps that stop answering after a restart no longer stay off the strip silently: Butterfly offers to reopen the app.
+- A Chrome window that opens over another one, such as "Who's using Chrome?", no longer leaves the previous window off the strip and above your other apps.
+- Windows slightly narrower than their column, such as Terminal, no longer show a strip at the screen edge for a moment after they move off screen.
+- The card shown at the edge of a neighbouring display now moves with its window while it fades out.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.2/Butterfly-1.29.2.zip" length="6101149" type="application/octet-stream" sparkle:edSignature="Z6Ka2ZRMAO0fHvvXVS3W4JO2Tea3YMDwO6pqED218p94fymg8cM/vnwAzJLwbdeF0D1nFIofewHluCoz20Q1Dw=="/>
+        </item>
+        <item>
             <title>1.29.1</title>
             <pubDate>Thu, 03 Dec 2026 00:36:06 +0100</pubDate>
             <sparkle:version>867</sparkle:version>
@@ -36,24 +53,6 @@
 - A window you hide with Command + H or minimize to the Dock now comes back with its width and to its place on the strip, instead of at the standard width next to the focused window.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.0/Butterfly-1.29.0.zip" length="6063279" type="application/octet-stream" sparkle:edSignature="jDxGuWlxIlJ5GmADqqmgaLg8SZiCEw9gSZPZLlWRBb9188P7Z02BtuHeIi1n8hY3DOSfw+NjfOtpDX2BJC5OAQ=="/>
-        </item>
-        <item>
-            <title>1.28.0</title>
-            <pubDate>Wed, 02 Dec 2026 21:19:18 +0100</pubDate>
-            <sparkle:version>861</sparkle:version>
-            <sparkle:shortVersionString>1.28.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## New
-- Dialogs float above the strip: open panels and sign-in windows (such as a "Sign in with Google" popup) sit in the middle of the window they belong to instead of taking a column, and move with it. Turn it off with Dialogs: Float above the strip in the Butterfly menu or in Settings › Strip & Windows.
-
-## Improved
-- When the next window does not fit before the edge shared with another display, its card now stays in the empty space. Click the card to go to that window.
-
-## Fixed
-- After you disconnect a display, windows hidden at its edge come back right away instead of after the next scroll.
-- The card at the edge shared with another display no longer flickers when you keep swiping past the end of the strip.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.28.0/Butterfly-1.28.0.zip" length="6048014" type="application/octet-stream" sparkle:edSignature="n9KF2/z3anzekRVGg0Dn+LbUS0d41fBblSYbLgPH3+oTiPqKcLRpW/plpGc1sfYU+k2M/hyN11fiYyq1W6LSBA=="/>
         </item>
     </channel>
 </rss>
