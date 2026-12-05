@@ -3,6 +3,19 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.30.2</title>
+            <pubDate>Sat, 05 Dec 2026 20:46:01 +0100</pubDate>
+            <sparkle:version>900</sparkle:version>
+            <sparkle:shortVersionString>1.30.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- With displays on both sides of the main one, hidden windows no longer show as strips along the bottom of the screen. They wait beside the shorter neighbour display instead, a little shorter, and come back at full size.
+- A window next to a wide focused window at an edge shared with another display now narrows to fit instead of hiding behind a card.
+- Chrome and Dia windows come back at their full size after being hidden, even when the app has just been brought to the front.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.30.2/Butterfly-1.30.2.zip" length="6295731" type="application/octet-stream" sparkle:edSignature="u4BlGNwBatXyq0YINX8tkqCXpPdLEUXljyw8LXbdVXRGjfIPIFGNiVNi/Cql9PV7LqAFJagbr6QvXWjk8WXdDg=="/>
+        </item>
+        <item>
             <title>1.30.0</title>
             <pubDate>Fri, 04 Dec 2026 10:35:14 +0100</pubDate>
             <sparkle:version>886</sparkle:version>
@@ -33,24 +46,6 @@
 - The card shown at the edge of a neighbouring display now moves with its window while it fades out.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.2/Butterfly-1.29.2.zip" length="6101149" type="application/octet-stream" sparkle:edSignature="Z6Ka2ZRMAO0fHvvXVS3W4JO2Tea3YMDwO6pqED218p94fymg8cM/vnwAzJLwbdeF0D1nFIofewHluCoz20Q1Dw=="/>
-        </item>
-        <item>
-            <title>1.29.1</title>
-            <pubDate>Thu, 03 Dec 2026 00:36:06 +0100</pubDate>
-            <sparkle:version>867</sparkle:version>
-            <sparkle:shortVersionString>1.29.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## New
-- Open new windows at full width: turn on New windows: Full width in the Butterfly menu or in Settings › Strip & Windows. Control + Option + F brings the standard width back.
-
-## Improved
-- On larger displays, a light swipe now moves between full-width windows the same way as between half-width ones.
-
-## Fixed
-- A window you hide with Command + H or minimize to the Dock now comes back with its width and to its place on the strip, instead of at the standard width next to the focused window.
-- Butterfly now recognizes the built-in trackpad on MacBooks that showed "No trackpad" in Settings and the tour, such as the 2021 MacBook Pro.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.1/Butterfly-1.29.1.zip" length="6063348" type="application/octet-stream" sparkle:edSignature="oPwolzWn059X7llH187O6aP0GRHPf/VeAWb3GzbyRli4LiCEJNLFp+4Qg0wNl4nLSs/EQ0De0sGqk3IBTk9kBA=="/>
         </item>
     </channel>
 </rss>
