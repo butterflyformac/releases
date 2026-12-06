@@ -3,6 +3,20 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.0</title>
+            <pubDate>Sun, 06 Dec 2026 19:40:19 +0100</pubDate>
+            <sparkle:version>905</sparkle:version>
+            <sparkle:shortVersionString>1.31.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## New
+- Swipe speed in Settings › Gestures & Mouse. Three-finger swipes are now lighter by default: a shorter swipe brings the next window. Move the slider left for the old feel (5) or right for an even lighter touch.
+
+## Fixed
+- If a second copy of Butterfly starts while one is already running (for example an old copy left in another folder that also opens at login), it now quits right away instead of moving the same windows. Windows no longer drift on their own and new windows land on the strip.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.0/Butterfly-1.31.0.zip" length="6312445" type="application/octet-stream" sparkle:edSignature="W2YHTm1dGksocfEjE+HVeg/kUyD7blowILmlNGLDSABoIRMeiwYoDDV19dJe3tF+Hb8bnEgAr32Pt902fpZaBw=="/>
+        </item>
+        <item>
             <title>1.30.2</title>
             <pubDate>Sat, 05 Dec 2026 20:46:01 +0100</pubDate>
             <sparkle:version>900</sparkle:version>
@@ -29,23 +43,6 @@
 - The license window now shows the full price line instead of cutting it off.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.30.0/Butterfly-1.30.0.zip" length="6259978" type="application/octet-stream" sparkle:edSignature="YfrEaOvWtU3Mgu9uRpMJH1FYVDwI8tIlswLBcKZhG8dTAEgjsjJs9Dm3fhpXDOV+ePj8vw8V8B/eJzY90+FBAw=="/>
-        </item>
-        <item>
-            <title>1.29.2</title>
-            <pubDate>Thu, 03 Dec 2026 12:39:26 +0100</pubDate>
-            <sparkle:version>882</sparkle:version>
-            <sparkle:shortVersionString>1.29.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Improved
-- On a display with neighbours on both sides, clicking a wider window now keeps the window next to it in view: the strip moves only as far as needed, and a window mostly on its display stays visible instead of being replaced by a card.
-
-## Fixed
-- Windows of apps that stop answering after a restart no longer stay off the strip silently: Butterfly offers to reopen the app.
-- A Chrome window that opens over another one, such as "Who's using Chrome?", no longer leaves the previous window off the strip and above your other apps.
-- Windows slightly narrower than their column, such as Terminal, no longer show a strip at the screen edge for a moment after they move off screen.
-- The card shown at the edge of a neighbouring display now moves with its window while it fades out.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.29.2/Butterfly-1.29.2.zip" length="6101149" type="application/octet-stream" sparkle:edSignature="Z6Ka2ZRMAO0fHvvXVS3W4JO2Tea3YMDwO6pqED218p94fymg8cM/vnwAzJLwbdeF0D1nFIofewHluCoz20Q1Dw=="/>
         </item>
     </channel>
 </rss>
