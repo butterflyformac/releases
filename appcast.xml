@@ -3,6 +3,18 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.2</title>
+            <pubDate>Tue, 08 Dec 2026 14:01:06 +0100</pubDate>
+            <sparkle:version>914</sparkle:version>
+            <sparkle:shortVersionString>1.31.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- Butterfly no longer quits when gesture events come from something other than this Mac's trackpad, for example another Mac's trackpad through Universal Control.
+- The focus ring that flashes after a focus change now outlines the whole window, title bar included. Before, it could sit a few points lower than the window and leave the title bar outside.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.2/Butterfly-1.31.2.zip" length="6314014" type="application/octet-stream" sparkle:edSignature="mJXzcSgU79RiL8JNaQRCDpgadmgsCXdyBy2eQ2EabAdknCV70+FNGBPO98D/9yyMEo3VzXYscuISMrFGCne4Dg=="/>
+        </item>
+        <item>
             <title>1.31.0</title>
             <pubDate>Sun, 06 Dec 2026 19:40:19 +0100</pubDate>
             <sparkle:version>905</sparkle:version>
@@ -28,21 +40,6 @@
 - Chrome and Dia windows come back at their full size after being hidden, even when the app has just been brought to the front.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.30.2/Butterfly-1.30.2.zip" length="6295731" type="application/octet-stream" sparkle:edSignature="u4BlGNwBatXyq0YINX8tkqCXpPdLEUXljyw8LXbdVXRGjfIPIFGNiVNi/Cql9PV7LqAFJagbr6QvXWjk8WXdDg=="/>
-        </item>
-        <item>
-            <title>1.30.0</title>
-            <pubDate>Fri, 04 Dec 2026 10:35:14 +0100</pubDate>
-            <sparkle:version>886</sparkle:version>
-            <sparkle:shortVersionString>1.30.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## New
-- When your trial ends, closing the license window can ask what you didn't like. It's optional: skip it, and nothing is sent until you click Send.
-- Send feedback… in the Butterfly menu during the trial, and Uninstall… in Settings › General, open the same short form.
-
-## Fixed
-- The license window now shows the full price line instead of cutting it off.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.30.0/Butterfly-1.30.0.zip" length="6259978" type="application/octet-stream" sparkle:edSignature="YfrEaOvWtU3Mgu9uRpMJH1FYVDwI8tIlswLBcKZhG8dTAEgjsjJs9Dm3fhpXDOV+ePj8vw8V8B/eJzY90+FBAw=="/>
         </item>
     </channel>
 </rss>
