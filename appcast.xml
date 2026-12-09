@@ -3,6 +3,17 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.3</title>
+            <pubDate>Wed, 09 Dec 2026 12:11:19 +0100</pubDate>
+            <sparkle:version>916</sparkle:version>
+            <sparkle:shortVersionString>1.31.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- Chrome windows no longer fall behind the strip when you move right after switching to Chrome. Before, Chrome could stand still for about half a second, up to 1,630 points behind the other windows, and then catch up. In our test it happened in 3 of 6 moves before and 1 of 12 after, and that one was a pause of about 90 ms.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.3/Butterfly-1.31.3.zip" length="6318769" type="application/octet-stream" sparkle:edSignature="I0Rl17Xg9Ry3askRxydl8aWG8vNh2qa7uZwEwNc+e7VwnvvlZD5/NbQ4Pg+4vejubXDz1Hnuovchhmv0ImqmCw=="/>
+        </item>
+        <item>
             <title>1.31.2</title>
             <pubDate>Tue, 08 Dec 2026 14:01:06 +0100</pubDate>
             <sparkle:version>914</sparkle:version>
@@ -27,19 +38,6 @@
 - If a second copy of Butterfly starts while one is already running (for example an old copy left in another folder that also opens at login), it now quits right away instead of moving the same windows. Windows no longer drift on their own and new windows land on the strip.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.0/Butterfly-1.31.0.zip" length="6312445" type="application/octet-stream" sparkle:edSignature="W2YHTm1dGksocfEjE+HVeg/kUyD7blowILmlNGLDSABoIRMeiwYoDDV19dJe3tF+Hb8bnEgAr32Pt902fpZaBw=="/>
-        </item>
-        <item>
-            <title>1.30.2</title>
-            <pubDate>Sat, 05 Dec 2026 20:46:01 +0100</pubDate>
-            <sparkle:version>900</sparkle:version>
-            <sparkle:shortVersionString>1.30.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- With displays on both sides of the main one, hidden windows no longer show as strips along the bottom of the screen. They wait beside the shorter neighbour display instead, a little shorter, and come back at full size.
-- A window next to a wide focused window at an edge shared with another display now narrows to fit instead of hiding behind a card.
-- Chrome and Dia windows come back at their full size after being hidden, even when the app has just been brought to the front.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.30.2/Butterfly-1.30.2.zip" length="6295731" type="application/octet-stream" sparkle:edSignature="u4BlGNwBatXyq0YINX8tkqCXpPdLEUXljyw8LXbdVXRGjfIPIFGNiVNi/Cql9PV7LqAFJagbr6QvXWjk8WXdDg=="/>
         </item>
     </channel>
 </rss>
