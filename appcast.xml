@@ -3,6 +3,19 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.6</title>
+            <pubDate>Mon, 14 Dec 2026 08:41:50 +0100</pubDate>
+            <sparkle:version>937</sparkle:version>
+            <sparkle:shortVersionString>1.31.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Improved
+- The license window shows the holiday price: $4.99 for one Mac until December 31, then $7.99.
+- Windows keep up better while the strip moves: in our tests Chrome trails the strip by about a third less and Terminal by almost half less.
+- Butterfly no longer pauses the strip to look up an app's windows while it moves, for example when an app opens a window mid-swipe.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.6/Butterfly-1.31.6.zip" length="6365128" type="application/octet-stream" sparkle:edSignature="JgTY55uYBeUN2kgxk30z8/nQmFAwAK+xJeLoVYfCD1E8ahyHcjCuR1XeHkR12oP2/5IRiP7N7jVKIg/HjkuLCw=="/>
+        </item>
+        <item>
             <title>1.31.4</title>
             <pubDate>Thu, 10 Dec 2026 12:51:12 +0100</pubDate>
             <sparkle:version>928</sparkle:version>
@@ -27,18 +40,6 @@
 - Chrome windows no longer fall behind the strip when you move right after switching to Chrome. Before, Chrome could stand still for about half a second, up to 1,630 points behind the other windows, and then catch up. In our test it happened in 3 of 6 moves before and 1 of 12 after, and that one was a pause of about 90 ms.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.3/Butterfly-1.31.3.zip" length="6318769" type="application/octet-stream" sparkle:edSignature="I0Rl17Xg9Ry3askRxydl8aWG8vNh2qa7uZwEwNc+e7VwnvvlZD5/NbQ4Pg+4vejubXDz1Hnuovchhmv0ImqmCw=="/>
-        </item>
-        <item>
-            <title>1.31.2</title>
-            <pubDate>Tue, 08 Dec 2026 14:01:06 +0100</pubDate>
-            <sparkle:version>914</sparkle:version>
-            <sparkle:shortVersionString>1.31.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- Butterfly no longer quits when gesture events come from something other than this Mac's trackpad, for example another Mac's trackpad through Universal Control.
-- The focus ring that flashes after a focus change now outlines the whole window, title bar included. Before, it could sit a few points lower than the window and leave the title bar outside.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.2/Butterfly-1.31.2.zip" length="6314014" type="application/octet-stream" sparkle:edSignature="mJXzcSgU79RiL8JNaQRCDpgadmgsCXdyBy2eQ2EabAdknCV70+FNGBPO98D/9yyMEo3VzXYscuISMrFGCne4Dg=="/>
         </item>
     </channel>
 </rss>
