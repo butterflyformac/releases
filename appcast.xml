@@ -3,6 +3,18 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.7</title>
+            <pubDate>Wed, 16 Dec 2026 09:30:22 +0100</pubDate>
+            <sparkle:version>940</sparkle:version>
+            <sparkle:shortVersionString>1.31.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- A window opened from a menu bar app, for example from its menu bar icon, now joins the strip right away.
+- Apps that do not respond when your Mac starts up are no longer left off the strip: Butterfly keeps trying and adds their windows as soon as they respond.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.7/Butterfly-1.31.7.zip" length="6382631" type="application/octet-stream" sparkle:edSignature="i0PfbHSVEqb1etGlfd6ewsoikGpG/O4rFsBib34y0mEoaxE76TsMNOLEnpb/Wdq/Muen+0tqLQKM8YXr/Ho+Cg=="/>
+        </item>
+        <item>
             <title>1.31.6</title>
             <pubDate>Mon, 14 Dec 2026 08:41:50 +0100</pubDate>
             <sparkle:version>937</sparkle:version>
@@ -29,17 +41,6 @@
 - Butterfly no longer keeps reopening itself when it was copied into Applications without Finder.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.4/Butterfly-1.31.4.zip" length="6353378" type="application/octet-stream" sparkle:edSignature="HCWXfePGtsLwvXxuiCjuGo9WgIfwq9IFNSB7iQGIUbowB0pTxiTM7DTOHygzAcLXA8dfZkW/7uq4ySdB+RuYAA=="/>
-        </item>
-        <item>
-            <title>1.31.3</title>
-            <pubDate>Wed, 09 Dec 2026 12:11:19 +0100</pubDate>
-            <sparkle:version>916</sparkle:version>
-            <sparkle:shortVersionString>1.31.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- Chrome windows no longer fall behind the strip when you move right after switching to Chrome. Before, Chrome could stand still for about half a second, up to 1,630 points behind the other windows, and then catch up. In our test it happened in 3 of 6 moves before and 1 of 12 after, and that one was a pause of about 90 ms.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.3/Butterfly-1.31.3.zip" length="6318769" type="application/octet-stream" sparkle:edSignature="I0Rl17Xg9Ry3askRxydl8aWG8vNh2qa7uZwEwNc+e7VwnvvlZD5/NbQ4Pg+4vejubXDz1Hnuovchhmv0ImqmCw=="/>
         </item>
     </channel>
 </rss>
