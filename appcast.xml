@@ -3,6 +3,18 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.8</title>
+            <pubDate>Fri, 18 Dec 2026 12:47:39 +0100</pubDate>
+            <sparkle:version>949</sparkle:version>
+            <sparkle:shortVersionString>1.31.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- When macOS refuses Butterfly access to some apps right after your Mac starts up, Butterfly now restarts itself once and puts their windows back on the strip.
+- macOS no longer shows a Screen Recording request at startup for a permission you already granted.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.8/Butterfly-1.31.8.zip" length="6403020" type="application/octet-stream" sparkle:edSignature="1O9HjnpRJhSghI8m8EDJnFxMXZC1g0p2RSDRvNgM7OK4A5CGXGpCP4t4plqXLH0he+B5/jzJeVHpmcbQfKfzCg=="/>
+        </item>
+        <item>
             <title>1.31.7</title>
             <pubDate>Wed, 16 Dec 2026 09:30:22 +0100</pubDate>
             <sparkle:version>940</sparkle:version>
@@ -26,21 +38,6 @@
 - Butterfly no longer pauses the strip to look up an app's windows while it moves, for example when an app opens a window mid-swipe.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.6/Butterfly-1.31.6.zip" length="6365128" type="application/octet-stream" sparkle:edSignature="JgTY55uYBeUN2kgxk30z8/nQmFAwAK+xJeLoVYfCD1E8ahyHcjCuR1XeHkR12oP2/5IRiP7N7jVKIg/HjkuLCw=="/>
-        </item>
-        <item>
-            <title>1.31.4</title>
-            <pubDate>Thu, 10 Dec 2026 12:51:12 +0100</pubDate>
-            <sparkle:version>928</sparkle:version>
-            <sparkle:shortVersionString>1.31.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Improved
-- On macOS 27.3, setup walks you through the new System & App Protection Override permission and tells you when macOS lets Butterfly control only some apps.
-
-## Fixed
-- When you use your Mac's trackpad to control another Mac with Universal Control, Butterfly no longer moves windows on the Mac you left. Swipes work again as soon as the pointer comes back.
-- Butterfly no longer keeps reopening itself when it was copied into Applications without Finder.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.4/Butterfly-1.31.4.zip" length="6353378" type="application/octet-stream" sparkle:edSignature="HCWXfePGtsLwvXxuiCjuGo9WgIfwq9IFNSB7iQGIUbowB0pTxiTM7DTOHygzAcLXA8dfZkW/7uq4ySdB+RuYAA=="/>
         </item>
     </channel>
 </rss>
