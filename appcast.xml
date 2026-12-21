@@ -3,6 +3,27 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.9</title>
+            <pubDate>Tue, 22 Dec 2026 00:28:37 +0100</pubDate>
+            <sparkle:version>964</sparkle:version>
+            <sparkle:shortVersionString>1.31.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Improved
+- With the desktop shown (⌃⌥D), pick an app in the Dock and your windows come back on the first click. If its window is in another workspace, Butterfly takes you there.
+- The permission window now explains the blue icon that macOS 27.3 shows, and gesture hints use the same names as System Settings.
+
+## Fixed
+- With the desktop shown, your windows stay hidden when a window closes or your Mac wakes from sleep.
+- A floating window keeps floating when you disconnect its display.
+- After a Mac restart, apps from your saved layout no longer end up in another workspace, and stacked windows get their heights back even when an app opens late.
+- Your license stays on your Mac when its file can't be read or the license server gives an unclear answer.
+- A trackpad unplugged and plugged back in within a few seconds keeps working.
+- When you quit Butterfly, windows from all workspaces go back where they were.
+- Resetting a shortcut no longer gives two actions the same keys.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.9/Butterfly-1.31.9.zip" length="6428744" type="application/octet-stream" sparkle:edSignature="aB/T1haYKHLy1Ka4OBw6GMny7row9cJpHuQBNdz9YCI/npdDvEbGCJgc3H6oIGeQM6Wt8ZsJ/8e2xo0xepN4AQ=="/>
+        </item>
+        <item>
             <title>1.31.8</title>
             <pubDate>Fri, 18 Dec 2026 12:47:39 +0100</pubDate>
             <sparkle:version>949</sparkle:version>
@@ -25,19 +46,6 @@
 - Apps that do not respond when your Mac starts up are no longer left off the strip: Butterfly keeps trying and adds their windows as soon as they respond.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.7/Butterfly-1.31.7.zip" length="6382631" type="application/octet-stream" sparkle:edSignature="i0PfbHSVEqb1etGlfd6ewsoikGpG/O4rFsBib34y0mEoaxE76TsMNOLEnpb/Wdq/Muen+0tqLQKM8YXr/Ho+Cg=="/>
-        </item>
-        <item>
-            <title>1.31.6</title>
-            <pubDate>Mon, 14 Dec 2026 08:41:50 +0100</pubDate>
-            <sparkle:version>937</sparkle:version>
-            <sparkle:shortVersionString>1.31.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Improved
-- The license window shows the holiday price: $4.99 for one Mac until December 31, then $7.99.
-- Windows keep up better while the strip moves: in our tests Chrome trails the strip by about a third less and Terminal by almost half less.
-- Butterfly no longer pauses the strip to look up an app's windows while it moves, for example when an app opens a window mid-swipe.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.6/Butterfly-1.31.6.zip" length="6365128" type="application/octet-stream" sparkle:edSignature="JgTY55uYBeUN2kgxk30z8/nQmFAwAK+xJeLoVYfCD1E8ahyHcjCuR1XeHkR12oP2/5IRiP7N7jVKIg/HjkuLCw=="/>
         </item>
     </channel>
 </rss>
