@@ -3,6 +3,25 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.10</title>
+            <pubDate>Tue, 22 Dec 2026 23:12:22 +0100</pubDate>
+            <sparkle:version>982</sparkle:version>
+            <sparkle:shortVersionString>1.31.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Improved
+- Unplug a display while you work, and the window you were using stays active and in view on the display that's left. Plug the display back in, and its windows return to it in the same order and at the same widths.
+
+## Fixed
+- Windows from an unplugged display go back to it even if you quit and reopened Butterfly in the meantime.
+- After you center the first or last column (⌃⌥C), the strip no longer jumps when you start to swipe.
+- A window you make narrower with the mouse stays at that width instead of springing back to an older one.
+- Pinching Overview closed before you lift your fingers no longer affects the next time you open it.
+- When you remove a workspace, its windows join the strip right away instead of staying in the corner of the screen.
+- On macOS 27.3, the permission window shows all its text and buttons.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.10/Butterfly-1.31.10.zip" length="6461525" type="application/octet-stream" sparkle:edSignature="2k8LwSIaL4GpuPY0DiKDXrqSH+ZiNLIV9Zd79bzT2JLVoLesVEE99WAkU/qIghLjbO1OJm57iTeyBe+mfixSDA=="/>
+        </item>
+        <item>
             <title>1.31.9</title>
             <pubDate>Tue, 22 Dec 2026 00:28:37 +0100</pubDate>
             <sparkle:version>964</sparkle:version>
@@ -34,18 +53,6 @@
 - macOS no longer shows a Screen Recording request at startup for a permission you already granted.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.8/Butterfly-1.31.8.zip" length="6403020" type="application/octet-stream" sparkle:edSignature="1O9HjnpRJhSghI8m8EDJnFxMXZC1g0p2RSDRvNgM7OK4A5CGXGpCP4t4plqXLH0he+B5/jzJeVHpmcbQfKfzCg=="/>
-        </item>
-        <item>
-            <title>1.31.7</title>
-            <pubDate>Wed, 16 Dec 2026 09:30:22 +0100</pubDate>
-            <sparkle:version>940</sparkle:version>
-            <sparkle:shortVersionString>1.31.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- A window opened from a menu bar app, for example from its menu bar icon, now joins the strip right away.
-- Apps that do not respond when your Mac starts up are no longer left off the strip: Butterfly keeps trying and adds their windows as soon as they respond.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.7/Butterfly-1.31.7.zip" length="6382631" type="application/octet-stream" sparkle:edSignature="i0PfbHSVEqb1etGlfd6ewsoikGpG/O4rFsBib34y0mEoaxE76TsMNOLEnpb/Wdq/Muen+0tqLQKM8YXr/Ho+Cg=="/>
         </item>
     </channel>
 </rss>
