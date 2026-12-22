@@ -8,11 +8,7 @@
             <sparkle:version>982</sparkle:version>
             <sparkle:shortVersionString>1.31.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Improved
-- Unplug a display while you work, and the window you were using stays active and in view on the display that's left. Plug the display back in, and its windows return to it in the same order and at the same widths.
-
-## Fixed
-- Windows from an unplugged display go back to it even if you quit and reopened Butterfly in the meantime.
+            <description sparkle:format="markdown"><![CDATA[## Fixed
 - After you center the first or last column (⌃⌥C), the strip no longer jumps when you start to swipe.
 - A window you make narrower with the mouse stays at that width instead of springing back to an older one.
 - Pinching Overview closed before you lift your fingers no longer affects the next time you open it.
