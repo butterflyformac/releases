@@ -3,6 +3,19 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.11</title>
+            <pubDate>Sat, 26 Dec 2026 09:26:52 +0100</pubDate>
+            <sparkle:version>994</sparkle:version>
+            <sparkle:shortVersionString>1.31.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- The thumb wheel on your mouse moves the strip when mouse software such as Logi Options+ is running.
+- A quick spin of the thumb wheel no longer sends the strip several columns too far.
+- When macOS refuses Butterfly's permission right after you start your Mac, even though you already allowed it, Butterfly restarts itself once instead of asking you again.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.11/Butterfly-1.31.11.zip" length="6476627" type="application/octet-stream" sparkle:edSignature="GBjAf/WbYYLW5r/r//jZGo9frIah7rHRsUmkpVHGyYz3GcBhB5H8AGAI0dniiq9v51wBhAqllIQPy4/Zsah4CQ=="/>
+        </item>
+        <item>
             <title>1.31.10</title>
             <pubDate>Tue, 22 Dec 2026 23:12:22 +0100</pubDate>
             <sparkle:version>982</sparkle:version>
@@ -37,18 +50,6 @@
 - Resetting a shortcut no longer gives two actions the same keys.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.9/Butterfly-1.31.9.zip" length="6428744" type="application/octet-stream" sparkle:edSignature="aB/T1haYKHLy1Ka4OBw6GMny7row9cJpHuQBNdz9YCI/npdDvEbGCJgc3H6oIGeQM6Wt8ZsJ/8e2xo0xepN4AQ=="/>
-        </item>
-        <item>
-            <title>1.31.8</title>
-            <pubDate>Fri, 18 Dec 2026 12:47:39 +0100</pubDate>
-            <sparkle:version>949</sparkle:version>
-            <sparkle:shortVersionString>1.31.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- When macOS refuses Butterfly access to some apps right after your Mac starts up, Butterfly now restarts itself once and puts their windows back on the strip.
-- macOS no longer shows a Screen Recording request at startup for a permission you already granted.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.8/Butterfly-1.31.8.zip" length="6403020" type="application/octet-stream" sparkle:edSignature="1O9HjnpRJhSghI8m8EDJnFxMXZC1g0p2RSDRvNgM7OK4A5CGXGpCP4t4plqXLH0he+B5/jzJeVHpmcbQfKfzCg=="/>
         </item>
     </channel>
 </rss>
