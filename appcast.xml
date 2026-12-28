@@ -3,6 +3,20 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.12</title>
+            <pubDate>Mon, 28 Dec 2026 14:02:29 +0100</pubDate>
+            <sparkle:version>1003</sparkle:version>
+            <sparkle:shortVersionString>1.31.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Improved
+- The strip moves more smoothly when you open an app for the first time, because its icon loads in the background.
+
+## Fixed
+- When macOS refuses permissions right after your Mac starts, Butterfly first checks that they work again and only then restarts itself. Before, it could restart too early and stay on the permission window.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.12/Butterfly-1.31.12.zip" length="6506887" type="application/octet-stream" sparkle:edSignature="Kaj/QRC7QZSqWAezwCshjtqPaqsLFUBmE/eWfotXQEB+3K+f/hxGwESA/U5u4IDuj8xNy3hTOsTVgTJenT1+Ag=="/>
+        </item>
+        <item>
             <title>1.31.11</title>
             <pubDate>Sat, 26 Dec 2026 09:26:52 +0100</pubDate>
             <sparkle:version>994</sparkle:version>
@@ -29,27 +43,6 @@
 - On macOS 27.3, the permission window shows all its text and buttons.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.10/Butterfly-1.31.10.zip" length="6461525" type="application/octet-stream" sparkle:edSignature="2k8LwSIaL4GpuPY0DiKDXrqSH+ZiNLIV9Zd79bzT2JLVoLesVEE99WAkU/qIghLjbO1OJm57iTeyBe+mfixSDA=="/>
-        </item>
-        <item>
-            <title>1.31.9</title>
-            <pubDate>Tue, 22 Dec 2026 00:28:37 +0100</pubDate>
-            <sparkle:version>964</sparkle:version>
-            <sparkle:shortVersionString>1.31.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Improved
-- With the desktop shown (⌃⌥D), pick an app in the Dock and your windows come back on the first click. If its window is in another workspace, Butterfly takes you there.
-- The permission window now explains the blue icon that macOS 27.3 shows, and gesture hints use the same names as System Settings.
-
-## Fixed
-- With the desktop shown, your windows stay hidden when a window closes or your Mac wakes from sleep.
-- A floating window keeps floating when you disconnect its display.
-- After a Mac restart, apps from your saved layout no longer end up in another workspace, and stacked windows get their heights back even when an app opens late.
-- Your license stays on your Mac when its file can't be read or the license server gives an unclear answer.
-- A trackpad unplugged and plugged back in within a few seconds keeps working.
-- When you quit Butterfly, windows from all workspaces go back where they were.
-- Resetting a shortcut no longer gives two actions the same keys.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.9/Butterfly-1.31.9.zip" length="6428744" type="application/octet-stream" sparkle:edSignature="aB/T1haYKHLy1Ka4OBw6GMny7row9cJpHuQBNdz9YCI/npdDvEbGCJgc3H6oIGeQM6Wt8ZsJ/8e2xo0xepN4AQ=="/>
         </item>
     </channel>
 </rss>
