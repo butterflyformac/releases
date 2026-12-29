@@ -3,6 +3,21 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.13</title>
+            <pubDate>Tue, 29 Dec 2026 14:52:53 +0100</pubDate>
+            <sparkle:version>1007</sparkle:version>
+            <sparkle:shortVersionString>1.31.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- When you open a window on another display, shortcuts work on it right away, without a click first.
+- A new tab in a floating window stays floating instead of moving to the strip.
+- ⌃⌥T in an app's About window no longer floats that app's main window.
+- With "Raw trackpad touches" on, a fast three-finger swipe up or down moves by one window, not two.
+- A fixed-size window you take out of a group stays in its own column.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.13/Butterfly-1.31.13.zip" length="6511567" type="application/octet-stream" sparkle:edSignature="E/WtvfX03juN7x/FStv6Rzce0iVCJuH8NWupS4dlwhDL2/Ne1qRznS9eU6ouJO6rT+wuwtKmpzBw5GgZR9V7AQ=="/>
+        </item>
+        <item>
             <title>1.31.12</title>
             <pubDate>Mon, 28 Dec 2026 14:02:29 +0100</pubDate>
             <sparkle:version>1003</sparkle:version>
@@ -28,21 +43,6 @@
 - When macOS refuses Butterfly's permission right after you start your Mac, even though you already allowed it, Butterfly restarts itself once instead of asking you again.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.11/Butterfly-1.31.11.zip" length="6476627" type="application/octet-stream" sparkle:edSignature="GBjAf/WbYYLW5r/r//jZGo9frIah7rHRsUmkpVHGyYz3GcBhB5H8AGAI0dniiq9v51wBhAqllIQPy4/Zsah4CQ=="/>
-        </item>
-        <item>
-            <title>1.31.10</title>
-            <pubDate>Tue, 22 Dec 2026 23:12:22 +0100</pubDate>
-            <sparkle:version>982</sparkle:version>
-            <sparkle:shortVersionString>1.31.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- After you center the first or last column (⌃⌥C), the strip no longer jumps when you start to swipe.
-- A window you make narrower with the mouse stays at that width instead of springing back to an older one.
-- Pinching Overview closed before you lift your fingers no longer affects the next time you open it.
-- When you remove a workspace, its windows join the strip right away instead of staying in the corner of the screen.
-- On macOS 27.3, the permission window shows all its text and buttons.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.10/Butterfly-1.31.10.zip" length="6461525" type="application/octet-stream" sparkle:edSignature="2k8LwSIaL4GpuPY0DiKDXrqSH+ZiNLIV9Zd79bzT2JLVoLesVEE99WAkU/qIghLjbO1OJm57iTeyBe+mfixSDA=="/>
         </item>
     </channel>
 </rss>
