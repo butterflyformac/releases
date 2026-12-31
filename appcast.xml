@@ -3,6 +3,20 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.31.14</title>
+            <pubDate>Thu, 31 Dec 2026 10:19:03 +0100</pubDate>
+            <sparkle:version>1014</sparkle:version>
+            <sparkle:shortVersionString>1.31.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixed
+- After a Mac restart, macOS can refuse the Accessibility permission for a few seconds, even when it is on. Butterfly now waits until that is over before it reopens itself, so your windows get back on the strip.
+- When Butterfly reopens itself, it checks that it is really running and tries again if not. Before, it could stay closed.
+- Butterfly no longer triggers a Screen Recording question at login when you already allowed it. For the first minute after a Mac start, moving the strip shows app icons instead of window previews.
+- When an app quits without macOS reporting it, its empty place no longer stays on the strip.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.14/Butterfly-1.31.14.zip" length="6521218" type="application/octet-stream" sparkle:edSignature="ctLMe7i2k27Fhy++Ws2sFMyJZ0OUhZzGe5UVcWBSRL64VCj+TwFgJ4LP5wPgz+SIKoDG/8gz4RKEpEr/WfPYAQ=="/>
+        </item>
+        <item>
             <title>1.31.13</title>
             <pubDate>Tue, 29 Dec 2026 14:52:53 +0100</pubDate>
             <sparkle:version>1007</sparkle:version>
@@ -30,19 +44,6 @@
 - When macOS refuses permissions right after your Mac starts, Butterfly first checks that they work again and only then restarts itself. Before, it could restart too early and stay on the permission window.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.12/Butterfly-1.31.12.zip" length="6506887" type="application/octet-stream" sparkle:edSignature="Kaj/QRC7QZSqWAezwCshjtqPaqsLFUBmE/eWfotXQEB+3K+f/hxGwESA/U5u4IDuj8xNy3hTOsTVgTJenT1+Ag=="/>
-        </item>
-        <item>
-            <title>1.31.11</title>
-            <pubDate>Sat, 26 Dec 2026 09:26:52 +0100</pubDate>
-            <sparkle:version>994</sparkle:version>
-            <sparkle:shortVersionString>1.31.11</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Fixed
-- The thumb wheel on your mouse moves the strip when mouse software such as Logi Options+ is running.
-- A quick spin of the thumb wheel no longer sends the strip several columns too far.
-- When macOS refuses Butterfly's permission right after you start your Mac, even though you already allowed it, Butterfly restarts itself once instead of asking you again.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.11/Butterfly-1.31.11.zip" length="6476627" type="application/octet-stream" sparkle:edSignature="GBjAf/WbYYLW5r/r//jZGo9frIah7rHRsUmkpVHGyYz3GcBhB5H8AGAI0dniiq9v51wBhAqllIQPy4/Zsah4CQ=="/>
         </item>
     </channel>
 </rss>
