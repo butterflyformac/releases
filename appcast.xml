@@ -3,6 +3,24 @@
     <channel>
         <title>Butterfly</title>
         <item>
+            <title>1.32.0</title>
+            <pubDate>Sat, 02 Jan 2027 00:31:21 +0100</pubDate>
+            <sparkle:version>1022</sparkle:version>
+            <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## New
+- Closed windows fly away. In Butterfly motion, a window you close folds into a butterfly with its app's icon and flies off the screen. You can turn it off in Settings › Motion.
+- What's New. After an update with new features, a small message offers to show them: up to three, each with a button that takes you there. You can also open it from the Butterfly menu or Settings › General.
+
+## Improved
+- When a closed window flies away, the other windows close the gap right away. Before, it could take about 0.6 s.
+
+## Fixed
+- When Butterfly reopens itself and its name has brackets, such as “Butterfly (1)”, it now opens once instead of up to 15 times.
+]]></description>
+            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.32.0/Butterfly-1.32.0.zip" length="6598566" type="application/octet-stream" sparkle:edSignature="iSJB1RjSE6pJDCIGtMRne5siyefs1npYUWTwj+2BCgpqPiB2F9r+hTEiH3L+xhFqaMUzANxO4vJm5awWIpCwCQ=="/>
+        </item>
+        <item>
             <title>1.31.14</title>
             <pubDate>Thu, 31 Dec 2026 10:19:03 +0100</pubDate>
             <sparkle:version>1014</sparkle:version>
@@ -30,20 +48,6 @@
 - A fixed-size window you take out of a group stays in its own column.
 ]]></description>
             <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.13/Butterfly-1.31.13.zip" length="6511567" type="application/octet-stream" sparkle:edSignature="E/WtvfX03juN7x/FStv6Rzce0iVCJuH8NWupS4dlwhDL2/Ne1qRznS9eU6ouJO6rT+wuwtKmpzBw5GgZR9V7AQ=="/>
-        </item>
-        <item>
-            <title>1.31.12</title>
-            <pubDate>Mon, 28 Dec 2026 14:02:29 +0100</pubDate>
-            <sparkle:version>1003</sparkle:version>
-            <sparkle:shortVersionString>1.31.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Improved
-- The strip moves more smoothly when you open an app for the first time, because its icon loads in the background.
-
-## Fixed
-- When macOS refuses permissions right after your Mac starts, Butterfly first checks that they work again and only then restarts itself. Before, it could restart too early and stay on the permission window.
-]]></description>
-            <enclosure url="https://github.com/butterflyformac/releases/releases/download/v1.31.12/Butterfly-1.31.12.zip" length="6506887" type="application/octet-stream" sparkle:edSignature="Kaj/QRC7QZSqWAezwCshjtqPaqsLFUBmE/eWfotXQEB+3K+f/hxGwESA/U5u4IDuj8xNy3hTOsTVgTJenT1+Ag=="/>
         </item>
     </channel>
 </rss>
